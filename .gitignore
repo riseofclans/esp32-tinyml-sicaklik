@@ -1,0 +1,6 @@
+secrets.h
+.env
+*.bin
+*.elf
+.vscode/
+.DS_Store
